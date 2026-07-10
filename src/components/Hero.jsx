@@ -22,7 +22,7 @@ export default function Hero() {
           variants={fadeUp}
           className="text-5xl font-extrabold leading-[1.04] text-puddly-text sm:text-6xl lg:text-7xl"
         >
-          Meet Puddly 💧
+          Meet Puddly
         </motion.h1>
         <motion.p variants={fadeUp} className="mt-5 text-2xl font-semibold text-puddly-pink">
           Your adorable desktop hydration companion.

@@ -6,7 +6,6 @@ const links = [
   ['Features', '#features'],
   ['Screenshots', '#screenshots'],
   ['Download', '#download'],
-  ['GitHub', repoUrl],
 ];
 
 export default function Navbar() {

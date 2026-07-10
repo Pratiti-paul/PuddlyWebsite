@@ -13,7 +13,7 @@ export default function Footer() {
           <p className="mt-3 text-sm leading-6 text-puddly-muted">
             Your adorable desktop hydration companion for macOS and Windows.
           </p>
-          <p className="mt-3 text-sm font-bold text-puddly-text">Made with 💙 by Pratiti Paul.</p>
+          <p className="mt-3 text-sm font-bold text-puddly-text">Made with 🩷 by Pratiti Paul.</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <a href={repoUrl} className="grid h-11 w-11 place-items-center rounded-full border border-puddly-border bg-white text-puddly-text shadow-soft transition hover:border-puddly-pink" aria-label="GitHub">

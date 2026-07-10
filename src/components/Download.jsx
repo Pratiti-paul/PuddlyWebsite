@@ -22,10 +22,10 @@ export default function Download() {
         </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
           <PrimaryButton href={releasesUrl} icon={Apple}>
-            🍎 Download for macOS
+            Download for macOS
           </PrimaryButton>
           <PrimaryButton href={releasesUrl} icon={MonitorDown}>
-            🪟 Download for Windows
+            Download for Windows
           </PrimaryButton>
         </div>
         <div className="mt-8 flex flex-wrap justify-center gap-3 text-sm font-bold text-puddly-muted">

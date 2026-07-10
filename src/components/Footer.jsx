@@ -22,9 +22,9 @@ export default function Footer() {
           <a href="https://www.linkedin.com/" className="grid h-11 w-11 place-items-center rounded-full border border-puddly-border bg-white text-puddly-text shadow-soft transition hover:border-puddly-pink" aria-label="LinkedIn">
             <Linkedin className="h-5 w-5" />
           </a>
-          <a href="https://github.com/Pratiti-paul" className="grid h-11 w-11 place-items-center rounded-full border border-puddly-border bg-white text-puddly-text shadow-soft transition hover:border-puddly-pink" aria-label="Portfolio">
+          {/* <a href="https://github.com/Pratiti-paul" className="grid h-11 w-11 place-items-center rounded-full border border-puddly-border bg-white text-puddly-text shadow-soft transition hover:border-puddly-pink" aria-label="Portfolio">
             <Sparkles className="h-5 w-5" />
-          </a>
+          </a> */}
         </div>
       </div>
       <div className="section-shell mt-8 text-sm text-puddly-muted">© 2026 Puddly. All rights reserved.</div>

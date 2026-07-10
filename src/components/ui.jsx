@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 
 export const releasesUrl = 'https://github.com/Pratiti-paul/Puddly/releases';
 export const repoUrl = 'https://github.com/Pratiti-paul/Puddly';
+export const iconUrl = '/assets/icon.png';
 
 export const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -57,13 +58,12 @@ export function SecondaryButton({ href, children, icon: Icon }) {
 
 export function PuddlyMark({ className = 'h-10 w-10' }) {
   return (
-    <span
-      className={`${className} puddly-gradient relative inline-flex shrink-0 items-center justify-center overflow-hidden rounded-[8px] shadow-soft`}
+    <img
+      src={iconUrl}
+      alt=""
+      className={`${className} shrink-0 rounded-[8px] object-cover shadow-soft`}
       aria-hidden="true"
-    >
-      <span className="absolute left-2 top-2 h-2 w-2 rounded-full bg-white/70" />
-      <span className="text-lg">💧</span>
-    </span>
+    />
   );
 }
 
@@ -97,18 +97,12 @@ export function PuddlyCharacter() {
         ♡
       </motion.span>
       <div className="absolute inset-x-8 bottom-8 h-16 rounded-full bg-puddly-pinkSoft/20 blur-2xl" />
-      <div className="absolute left-1/2 top-8 h-[300px] w-[220px] -translate-x-1/2 rounded-[48%_48%_46%_46%] bg-gradient-to-br from-puddly-pink via-puddly-pinkSoft to-puddly-accent shadow-float sm:h-[360px] sm:w-[260px]">
-        <div className="absolute left-12 top-16 h-10 w-7 rounded-full bg-white/38 blur-sm" />
-        <div className="absolute left-1/2 top-32 flex w-28 -translate-x-1/2 items-center justify-between sm:top-40">
-          <span className="h-4 w-4 rounded-full bg-puddly-text" />
-          <span className="h-4 w-4 rounded-full bg-puddly-text" />
-        </div>
-        <div className="absolute left-1/2 top-44 h-8 w-20 -translate-x-1/2 rounded-b-full border-b-[5px] border-puddly-text sm:top-52" />
-        <div className="absolute -left-5 top-48 h-8 w-14 rotate-[-18deg] rounded-full bg-puddly-pinkSoft" />
-        <div className="absolute -right-5 top-48 h-8 w-14 rotate-[18deg] rounded-full bg-puddly-pinkSoft" />
-        <div className="absolute bottom-5 left-14 h-10 w-8 rounded-full bg-white/80" />
-        <div className="absolute bottom-5 right-14 h-10 w-8 rounded-full bg-white/80" />
-      </div>
+      <img
+        src={iconUrl}
+        alt="Puddly pink droplet app icon"
+        className="absolute left-1/2 top-8 h-[300px] w-[300px] -translate-x-1/2 rounded-[38px] object-cover shadow-float sm:h-[360px] sm:w-[360px]"
+        loading="eager"
+      />
     </motion.div>
   );
 }
